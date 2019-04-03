@@ -11,11 +11,11 @@
 
 ## 各小组开发情况记录
 
-* [后台管理子系统](./后台管理子系统.md)
-* [排课子系统](./排课子系统.md)
-* [选课子系统](./选课子系统.md)
-* [成绩管理子系统](./成绩管理子系统)
-* [毕业设计管理子系统](./毕业设计管理子系统.md)
+* [后台管理子系统](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E5%90%8E%E5%8F%B0%E7%AE%A1%E7%90%86%E5%AD%90%E7%B3%BB%E7%BB%9F)
+* [排课子系统](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E6%8E%92%E8%AF%BE%E5%AD%90%E7%B3%BB%E7%BB%9F)
+* [选课子系统](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E9%80%89%E8%AF%BE%E5%AD%90%E7%B3%BB%E7%BB%9F)
+* [成绩管理子系统](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E6%88%90%E7%BB%A9%E7%AE%A1%E7%90%86%E5%AD%90%E7%B3%BB%E7%BB%9F)
+* [毕业设计管理子系统](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1%E7%AE%A1%E7%90%86%E5%AD%90%E7%B3%BB%E7%BB%9F)
 
 ## 测试记录
 

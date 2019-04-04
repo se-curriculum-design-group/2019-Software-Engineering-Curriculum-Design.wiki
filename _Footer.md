@@ -30,7 +30,8 @@ adminDepartmentCourse | 管理员根据学院查询全校所有的课 | 教师�
 adminMajorCourse | 管理员根据专业查询全校所有的课程 | 管理员点击专业设置好之后，通过ajax方法回传，从专业培养计划和教师授课表中筛选出指定学院专业的课程和选课人数
 adminSearchStuTable | 管理员搜索指定学生的课表| 点击搜索之后可搜索出对应学生的选课信息，并且对此学生的已选课程进行操作
 
-
+## 选课子系统整体UML用例图
+- ![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E9%80%89%E8%AF%BE%E5%AD%90%E7%B3%BB%E7%BB%9F%E6%95%B4%E4%BD%93%E7%94%A8%E4%BE%8B%E5%9B%BE.png)
 ## 学生界面设计图
 - ![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E5%AD%A6%E7%94%9F%E9%80%89%E8%AF%BE%E8%AE%BE%E8%AE%A1%E5%9B%BE.jpg)
 ## 教师界面设计图

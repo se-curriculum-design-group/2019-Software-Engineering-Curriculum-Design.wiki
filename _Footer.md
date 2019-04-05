@@ -32,6 +32,8 @@ adminSearchStuTable | 管理员搜索指定学生的课表| 点击搜索之后�
 
 ## 选课子系统整体UML用例图
 - ![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E9%80%89%E8%AF%BE%E5%AD%90%E7%B3%BB%E7%BB%9F%E6%95%B4%E4%BD%93%E7%94%A8%E4%BE%8B%E5%9B%BE.png)
+## 教师授课信息用例图
+![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E6%95%99%E5%B8%88%E6%8E%88%E8%AF%BE%E7%94%A8%E4%BE%8B%E5%9B%BE.png)
 ## 学生界面设计图
 - ![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E5%AD%A6%E7%94%9F%E9%80%89%E8%AF%BE%E8%AE%BE%E8%AE%A1%E5%9B%BE.jpg)
 ## 教师界面设计图

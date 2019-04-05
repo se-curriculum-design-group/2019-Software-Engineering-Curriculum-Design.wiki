@@ -42,12 +42,12 @@ adminSearchStuTable | 管理员搜索指定学生的课表| 点击搜索之后�
 ![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E6%95%99%E5%B8%88%E6%8E%88%E8%AF%BE%E6%B4%BB%E5%8A%A8%E5%9B%BE.png)
 ## 学生选课活动图
 ![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E5%AD%A6%E7%94%9F%E9%80%89%E8%AF%BE%E6%B4%BB%E5%8A%A8%E5%9B%BE.png)
+## 管理员查询活动图
+![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E7%AE%A1%E7%90%86%E5%91%98%E6%9F%A5%E8%AF%A2%E6%B4%BB%E5%8A%A8%E5%9B%BE.png)
 ## 学生界面设计图
 - ![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E5%AD%A6%E7%94%9F%E9%80%89%E8%AF%BE%E8%AE%BE%E8%AE%A1%E5%9B%BE.jpg)
 ## 教师界面设计图
 - ![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E6%95%99%E5%B8%88%E6%8E%88%E8%AF%BE%E8%AE%BE%E8%AE%A1%E5%9B%BE.jpg)
-## 管理员查询活动图
-![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E7%AE%A1%E7%90%86%E5%91%98%E6%9F%A5%E8%AF%A2%E6%B4%BB%E5%8A%A8%E5%9B%BE.png)
 ## 管理员界面设计图
 ![](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/blob/courseSelection/EMS/courseSelection/Needings/%E7%AE%A1%E7%90%86%E5%91%98%E8%AE%BE%E8%AE%A1%E5%9B%BE.jpg)
 待续...

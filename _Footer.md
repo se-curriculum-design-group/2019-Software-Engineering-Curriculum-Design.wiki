@@ -1,1 +1,1 @@
-Copyright 北京化工大学，2019
+Copyright 2019, Beijing University of Chemical Technology.

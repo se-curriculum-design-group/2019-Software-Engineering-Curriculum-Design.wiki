@@ -2,6 +2,8 @@
 
 * [About](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki)
 * [Readme Instruction](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design)
+* [项目管理计划](./others/EMS_项目管理计划.pdf)
+* [项目编码规范](./others/EMS_编码规范.pdf)
 
 ## 会议记录
 

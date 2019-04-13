@@ -2,13 +2,16 @@
 
 * [About](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki)
 * [Readme Instruction](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design)
+* [项目管理计划](https://github.com/RonDen/SoftwareEngineering/blob/master/others/EMS_%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E8%AE%A1%E5%88%92.pdf)
+* [项目编码规范](https://github.com/RonDen/SoftwareEngineering/blob/master/others/EMS_%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83.pdf)
 
 ## 会议记录
 
 * [第一次会议记录](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-03-15%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BC%9A%E8%AE%AE%E8%AE%B0%E5%BD%95)
 * [第二次会议记录](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-03-22%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BC%9A%E8%AE%AE%E8%AE%B0%E5%BD%95)
 * [第三次会议记录](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-03-29%E6%97%A5%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%BC%9A%E8%AE%AE%E8%AE%B0%E5%BD%95)
-
+* [第四次会议记录](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-04-01%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%BC%9A%E8%AE%AE%E8%AE%B0%E5%BD%95)
+* [第五次会议记录](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-04-08%E7%AC%AC%E4%BA%94%E6%AC%A1%E4%BC%9A%E8%AE%AE%E8%AE%B0%E5%BD%95)
 ## 各小组开发情况记录
 
 * [后台管理子系统](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E5%90%8E%E5%8F%B0%E7%AE%A1%E7%90%86%E5%AD%90%E7%B3%BB%E7%BB%9F)

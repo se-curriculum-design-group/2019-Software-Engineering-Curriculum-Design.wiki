@@ -34,7 +34,7 @@
 * [毕业设计管理子系统]
   * [项目主页](https://github.com/Invisibleee/Graduation-project-management-system)
   * [需求分析](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1%E7%AE%A1%E7%90%86%E5%AD%90%E7%B3%BB%E7%BB%9F%E5%8A%9F%E8%83%BD%E5%88%86%E6%9E%90)
-  * [原型设计]
+  * [原型设计](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1%E5%AD%90%E7%B3%BB%E7%BB%9F%E5%8E%9F%E5%9E%8B%E8%AE%BE%E8%AE%A1)
 
 ## 测试记录
 

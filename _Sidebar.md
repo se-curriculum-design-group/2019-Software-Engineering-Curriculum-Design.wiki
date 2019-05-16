@@ -15,6 +15,7 @@
 * [第五次会议记录](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-04-08%E7%AC%AC%E4%BA%94%E6%AC%A1%E4%BC%9A%E8%AE%AE%E8%AE%B0%E5%BD%95)
 ## 开发周记
 * [第六周开发周记](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-04-21%E7%AC%AC%E5%85%AD%E5%91%A8%E5%BC%80%E5%8F%91%E5%91%A8%E8%AE%B0)
+* [第八周开发周记](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-05-05%E7%AC%AC%E5%85%AB%E5%91%A8%E5%BC%80%E5%8F%91%E5%91%A8%E8%AE%B0)
 ## 各小组开发情况记录
 
 * 后台管理子系统

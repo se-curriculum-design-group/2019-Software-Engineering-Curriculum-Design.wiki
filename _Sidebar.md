@@ -4,7 +4,9 @@
 * [Readme Instruction](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design)
 * [项目管理计划](https://github.com/RonDen/SoftwareEngineering/blob/master/others/EMS_%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E8%AE%A1%E5%88%92.pdf)
 * [项目编码规范](https://github.com/RonDen/SoftwareEngineering/blob/master/others/EMS_%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83.pdf)
-
+* [安装运行指南](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E5%AE%89%E8%A3%85%E8%BF%90%E8%A1%8C%E6%8C%87%E5%AF%BC)
+* [合作开发说明](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%AF%B4%E6%98%8E)
+* [软件测试规范](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95%E8%AF%B4%E6%98%8E)
 
 ## 会议记录
 
@@ -16,6 +18,8 @@
 ## 开发周记
 * [第六周开发周记](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-04-21%E7%AC%AC%E5%85%AD%E5%91%A8%E5%BC%80%E5%8F%91%E5%91%A8%E8%AE%B0)
 * [第八周开发周记](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-05-05%E7%AC%AC%E5%85%AB%E5%91%A8%E5%BC%80%E5%8F%91%E5%91%A8%E8%AE%B0)
+* [第九周开发周记](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/2019-05-12%E7%AC%AC%E4%B9%9D%E5%91%A8%E5%BC%80%E5%8F%91%E5%91%A8%E8%AE%B0)
+
 ## 各小组开发情况记录
 
 * 后台管理子系统
